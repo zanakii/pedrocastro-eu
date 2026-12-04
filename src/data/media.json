@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T01:05:10.844Z",
+  "updatedAt": "2026-12-04T13:53:16.484Z",
   "music": [
     {
       "kind": "album",
@@ -54,6 +54,13 @@
   ],
   "books": [
     {
+      "title": "Sea of Tranquility",
+      "author": "Emily St. John Mandel",
+      "url": "https://www.goodreads.com/book/show/123639782",
+      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1679622932l/123639782.jpg",
+      "readAt": "2026-12-04T13:53:16.366Z"
+    },
+    {
       "title": "Yellowface",
       "author": "R.F. Kuang",
       "url": "https://www.goodreads.com/book/show/203382742",
@@ -83,6 +90,7 @@
     }
   ],
   "booksSeen": [
+    "https://www.goodreads.com/book/show/123639782",
     "https://www.goodreads.com/book/show/203382742",
     "https://www.goodreads.com/book/show/6004237",
     "https://www.goodreads.com/book/show/50202953",
