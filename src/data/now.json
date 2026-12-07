@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T08:11:45.832Z",
+  "updatedAt": "2026-12-07T21:54:02.775Z",
   "listening": {
     "kind": "album",
     "album": "Lost Weekend",
@@ -18,13 +18,13 @@
     "startedAt": "2026-12-04T13:53:15.574Z"
   },
   "watching": {
-    "title": "Toy Story 5",
-    "year": "2026",
-    "rating": 3.5,
+    "title": "My Salinger Year",
+    "year": "2020",
+    "rating": 4,
     "rewatch": false,
-    "url": "https://letterboxd.com/film/toy-story-5/",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/1/8/6/977186-toy-story-5-0-600-0-900-crop.jpg?v=d0ac6a7d01",
-    "watchedAt": "2026-11-27T00:00:00.000Z"
+    "url": "https://letterboxd.com/film/my-salinger-year/",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/6/7/6/1/546761-my-salinger-year-0-600-0-900-crop.jpg?v=42eb9ff55e",
+    "watchedAt": "2026-12-07T00:00:00.000Z"
   },
   "series": {
     "show": "The Wire",
