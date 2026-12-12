@@ -31,8 +31,7 @@ jobs:
       - name: Refresh now data
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         env:
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
-          LASTFM_USERNAME: ${{ secrets.LASTFM_USERNAME }}
+          LISTENBRAINZ_USERNAME: ${{ secrets.LISTENBRAINZ_USERNAME }}
           GOODREADS_USER_ID: ${{ secrets.GOODREADS_USER_ID }}
           LETTERBOXD_USERNAME: ${{ secrets.LETTERBOXD_USERNAME }}
           SIMKL_CLIENT_ID: ${{ secrets.SIMKL_CLIENT_ID }}

@@ -24,3 +24,8 @@ and redeploys.
 
 No backend, no database. The data is a JSON file in the repo that a cron job
 keeps fresh. It's the same pattern everything else here is built on.
+
+*Update, 12 December 2026:* Last.fm put its API behind a paid subscription in
+late November, so listening now comes from ListenBrainz, which reads Spotify
+directly. Goodreads lost its RSS feeds in October and is read through its shelf
+widget instead. The rest still stands.

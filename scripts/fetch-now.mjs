@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Fetches recent listening (Last.fm), reading (Goodreads), watching
+// Fetches recent listening (ListenBrainz), reading (Goodreads), watching
 // (Letterboxd) and series (Simkl) and writes two files:
 //   src/data/now.json   - the single latest item per type (the *Now* section)
 //   src/data/media.json - up to 5 per type within 3 months (the /before/ timeline)
@@ -8,8 +8,8 @@
 // preserves the previous value rather than blanking the site.
 //
 // Required env (set as repo secrets in CI, or in a local .env for testing):
-//   LASTFM_API_KEY      - https://www.last.fm/api/account/create
-//   LASTFM_USERNAME     - your Last.fm handle
+//   LISTENBRAINZ_USERNAME - your listenbrainz.org/user/<username> handle (no key:
+//                           public listens are readable without a token)
 //   GOODREADS_USER_ID   - numeric portion of your goodreads.com/user/show/<id> URL
 //   LETTERBOXD_USERNAME - your letterboxd.com/<username> handle
 //   SIMKL_CLIENT_ID     - Simkl API app client id (https://simkl.com/settings/developer/)
@@ -59,54 +59,52 @@ async function readJson(path) {
 }
 
 // ---------------------------------------------------------------------------
-// Last.fm — recent listening
+// ListenBrainz — recent listening
 // ---------------------------------------------------------------------------
+//
+// Last.fm made its whole API Pro-only around 24 November 2026, so listening
+// moved here: MetaBrainz's open scrobble store, whose public listens need no
+// key. Its API rules ask for a User-Agent naming the app and a contact URL.
 
-// Last.fm's API returns track/artist URLs with `+` for spaces, but their web
-// server returns 406 Not Acceptable for `+` in the URL *path* (in a path, `+`
-// is a literal plus, not a space). Re-encoding `+` as `%20` makes the links
-// resolve. Literal pluses in names come back as `%2B`, so this is safe.
-function fixLastfmUrl(url) {
-  return url ? url.replace(/\+/g, '%20') : null;
+const LISTENBRAINZ_API = 'https://api.listenbrainz.org/1/';
+const LISTENBRAINZ_UA = 'pedrocastro.eu-now/1.0 ( https://pedrocastro.eu )';
+
+// Most listens are matched to MusicBrainz. Links and art come from that match;
+// an unmatched listen keeps its names but goes without both, rather than
+// pointing somewhere that has nothing on it.
+const MUSICBRAINZ = 'https://musicbrainz.org';
+
+// The match carries the Cover Art Archive image id, so the thumbnail URL can be
+// built directly instead of asking the archive. 250px is ample for the card.
+function coverArtUrl(mapping) {
+  if (!mapping?.caa_release_mbid || !mapping?.caa_id) return null;
+  return `https://coverartarchive.org/release/${mapping.caa_release_mbid}/${mapping.caa_id}-250.jpg`;
 }
 
-// Last.fm returns an array of {'#text': url, size}. Prefer the largest, and
-// drop the generic "no art" star placeholder so the card stays imageless
-// rather than showing a meaningless grey star.
-const LASTFM_PLACEHOLDER = '2a96cbd8b46e442fc41c2b86b821562f';
-function pickLastfmImage(images) {
-  if (!Array.isArray(images)) return null;
-  for (const size of ['extralarge', 'large', 'medium', 'small']) {
-    const found = images.find((i) => i.size === size && i['#text']);
-    if (found) {
-      return found['#text'].includes(LASTFM_PLACEHOLDER) ? null : found['#text'];
-    }
-  }
+// The album page is the release group (the record), not one pressing of it.
+function albumPageUrl(mapping) {
+  if (mapping?.release_group_mbid) return `${MUSICBRAINZ}/release-group/${mapping.release_group_mbid}`;
+  if (mapping?.release_mbid) return `${MUSICBRAINZ}/release/${mapping.release_mbid}`;
   return null;
 }
 
-// Album pages aren't in the recenttracks payload — only the names — so build
-// the canonical /music/<artist>/<album> path. Same `%20` rule as fixLastfmUrl:
-// the web server rejects `+` in a URL path.
-function lastfmAlbumUrl(artist, album) {
-  if (!artist || !album) return null;
-  return `https://www.last.fm/music/${encodeURIComponent(artist)}/${encodeURIComponent(album)}`;
-}
-
-function normalizeTrack(track) {
-  const nowPlaying = track['@attr']?.nowplaying === 'true';
-  const playedAt = track.date?.uts
-    ? new Date(Number(track.date.uts) * 1000).toISOString()
-    : null;
+// `albumUrl` is working data for groupAlbums only; fetchMusicList strips it so
+// it never reaches the JSON.
+function normalizeListen(listen, { nowPlaying = false } = {}) {
+  const meta = listen.track_metadata ?? {};
+  const mapping = meta.mbid_mapping;
   return {
     kind: 'track',
-    track: track.name ?? null,
-    artist: track.artist?.['#text'] ?? null,
-    album: track.album?.['#text'] || null,
-    url: fixLastfmUrl(track.url),
-    image: pickLastfmImage(track.image),
-    playedAt,
+    track: meta.track_name ?? null,
+    artist: meta.artist_name ?? null,
+    album: meta.release_name || null,
+    url: mapping?.recording_mbid ? `${MUSICBRAINZ}/recording/${mapping.recording_mbid}` : null,
+    image: coverArtUrl(mapping),
+    playedAt: !nowPlaying && listen.listened_at
+      ? new Date(listen.listened_at * 1000).toISOString()
+      : null,
     nowPlaying,
+    albumUrl: albumPageUrl(mapping),
   };
 }
 
@@ -123,7 +121,7 @@ function dedupeConsecutive(tracks) {
 }
 
 // Album identity is the artist+album name pair, case- and whitespace-insensitive
-// (Last.fm is inconsistent about both). Null when either name is missing, which
+// (scrobblers are inconsistent about both). Null when either name is missing, which
 // is common for singles and some scrobblers. The two halves are joined on a NUL,
 // written as an escape so this file stays plain text: no real name contains one,
 // so no artist/album pair can collide with a different one.
@@ -172,7 +170,7 @@ function groupAlbums(tracks) {
       album: latest.album,
       artist: latest.artist,
       trackCount: group.tracks.size,
-      url: lastfmAlbumUrl(latest.artist, latest.album) ?? latest.url,
+      url: latest.albumUrl ?? latest.url,
       image: latest.image,
       playedAt: latest.playedAt,
       nowPlaying: false,
@@ -181,29 +179,82 @@ function groupAlbums(tracks) {
   return out;
 }
 
-async function fetchMusicList() {
-  const apiKey = process.env.LASTFM_API_KEY;
-  const user = process.env.LASTFM_USERNAME;
-  if (!apiKey || !user) {
-    console.warn('[feeds] Last.fm env missing; skipping listening');
+async function listenbrainzGet(path, params = {}) {
+  const url = new URL(path, LISTENBRAINZ_API);
+  for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
+  const res = await fetch(url, { headers: { 'user-agent': LISTENBRAINZ_UA } });
+  if (!res.ok) throw new Error(`ListenBrainz ${res.status} on ${path}`);
+  return res.json();
+}
+
+// What a row stands for: an album row is its album, a track row its track.
+function musicRowKey(row) {
+  if (row.kind === 'album') {
+    const album = albumKey(row);
+    return album ? `album:${album}` : null;
+  }
+  return `track:${(row.artist ?? '').trim().toLowerCase()}\u0000${(row.track ?? '').trim().toLowerCase()}`;
+}
+
+// What would make an older row redundant: the same row, or — for a track — a
+// fresh album row for the record it's on. Another song off the same album
+// played as a single track doesn't count.
+function musicRowCoveredBy(row) {
+  const keys = [musicRowKey(row)];
+  const album = albumKey(row);
+  if (row.kind === 'track' && album) keys.push(`album:${album}`);
+  return keys.filter(Boolean);
+}
+
+// A fetch only sees its last 200 listens, and a successful one used to replace
+// the list outright. Rows from before the oldest listen fetched can't have been
+// re-seen, so carry them over from the previous snapshot instead of losing
+// them — which is also what keeps the pre-ListenBrainz (Last.fm) rows through
+// the handover until they age out of the window. A carried row already
+// represented by a fresh row (same track, or same album) is dropped.
+function carryOlderRows(fresh, previous, oldestFetched) {
+  if (!Array.isArray(previous) || !oldestFetched) return fresh;
+  const cutoff = new Date(oldestFetched).getTime();
+  const seen = new Set(fresh.map(musicRowKey).filter(Boolean));
+  const carried = previous.filter((row) => {
+    if (row.nowPlaying || !row.playedAt) return false;
+    if (new Date(row.playedAt).getTime() >= cutoff) return false;
+    return !musicRowCoveredBy(row).some((k) => seen.has(k));
+  });
+  return [...fresh, ...carried];
+}
+
+async function fetchMusicList(previous) {
+  const user = process.env.LISTENBRAINZ_USERNAME;
+  if (!user) {
+    console.warn('[feeds] ListenBrainz env missing; skipping listening');
     return null;
   }
-  const url = new URL('https://ws.audioscrobbler.com/2.0/');
-  url.searchParams.set('method', 'user.getrecenttracks');
-  url.searchParams.set('user', user);
-  url.searchParams.set('api_key', apiKey);
-  url.searchParams.set('format', 'json');
-  // Album grouping needs far more headroom than track rows did: 30 scrobbles is
-  // only about three records. 200 is Last.fm's per-page maximum.
-  url.searchParams.set('limit', '200');
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Last.fm ${res.status}`);
-  const json = await res.json();
-  const tracks = json?.recenttracks?.track;
-  if (!Array.isArray(tracks) || tracks.length === 0) return null;
-  // Return the full grouped list; the ~3-month window and per-type cap are
-  // enforced centrally in clampMedia so every write obeys them.
-  return groupAlbums(dedupeConsecutive(tracks.map(normalizeTrack)));
+  const userPath = `user/${encodeURIComponent(user)}/`;
+  // Album grouping needs headroom: 30 listens is only about three records.
+  const json = await listenbrainzGet(`${userPath}listens`, { count: '200' });
+  const listens = json?.payload?.listens;
+  if (!Array.isArray(listens) || listens.length === 0) return null;
+
+  // Now playing is a separate call. It's a nicety, so its failure costs only
+  // the live row, never the listens already fetched.
+  let playing = [];
+  try {
+    const now = await listenbrainzGet(`${userPath}playing-now`);
+    playing = (now?.payload?.listens ?? []).map((l) => normalizeListen(l, { nowPlaying: true }));
+  } catch (err) {
+    console.error('[feeds] ListenBrainz playing-now failed:', err.message);
+  }
+
+  const tracks = [...playing, ...listens.map((l) => normalizeListen(l))];
+  const grouped = groupAlbums(dedupeConsecutive(tracks)).map(({ albumUrl, ...row }) => row);
+  const oldest = tracks.reduce(
+    (min, t) => (t.playedAt && (!min || t.playedAt < min) ? t.playedAt : min),
+    null,
+  );
+  // Return the full list; the ~3-month window and per-type cap are enforced
+  // centrally in clampMedia so every write obeys them.
+  return carryOlderRows(grouped, previous, oldest);
 }
 
 // ---------------------------------------------------------------------------
@@ -627,7 +678,7 @@ async function safe(label, fn, fallback) {
 const prevNow = await readJson(NOW_PATH);
 const prevMedia = await readJson(MEDIA_PATH);
 
-const musicList = await safe('music', fetchMusicList, prevMedia?.music ?? null);
+const musicList = await safe('music', () => fetchMusicList(prevMedia?.music), prevMedia?.music ?? null);
 const reading = await safe('reading', () => fetchReading(prevNow?.reading), prevNow?.reading ?? null);
 const booksFetch = await safe(
   'books',

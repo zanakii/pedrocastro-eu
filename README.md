@@ -23,7 +23,7 @@ npm run preview  # serve the built site
 
 ## Now + Media data (listening / reading / watching)
 
-`scripts/fetch-now.mjs` pulls recent listening (Last.fm), reading (Goodreads),
+`scripts/fetch-now.mjs` pulls recent listening (ListenBrainz), reading (Goodreads),
 watching films (Letterboxd) and watching series (Simkl) and writes two files:
 
 - `src/data/now.json` — the single latest item per type (the *Now* section).
@@ -49,8 +49,7 @@ Required env vars (each source is independent — leave one out to disable it):
 
 | Var                     | Source     | How to get it |
 | ----------------------- | ---------- | ------------- |
-| `LASTFM_API_KEY`        | Last.fm    | <https://www.last.fm/api/account/create> |
-| `LASTFM_USERNAME`       | Last.fm    | your handle |
+| `LISTENBRAINZ_USERNAME` | ListenBrainz | your handle — no key needed; connect Spotify under *Settings → Music services* |
 | `GOODREADS_USER_ID`     | Goodreads  | numeric ID from your profile URL (`goodreads.com/user/show/<id>-name`) |
 | `LETTERBOXD_USERNAME`   | Letterboxd | your handle |
 | `SIMKL_CLIENT_ID`       | Simkl      | create an app at <https://simkl.com/settings/developer/> |
@@ -71,8 +70,8 @@ Required env vars (each source is independent — leave one out to disable it):
 > discriminated by `kind: 'album' | 'track'`. `describeListening` in
 > `src/lib/now.ts` is the one place either shape becomes card text.
 
-> **Link fixes baked into the fetcher:** Last.fm URLs are re-encoded (`+` → `%20`,
-> else their site 406s), Goodreads links point at the book (`/book/show/<id>`)
+> **Link fixes baked into the fetcher:** music links go to the MusicBrainz
+> recording or release group (none when a listen isn't matched), Goodreads links point at the book (`/book/show/<id>`)
 > rather than the review, and Letterboxd links point at the canonical film page
 > (`/film/<slug>/`) rather than the personal diary entry.
 
@@ -82,10 +81,10 @@ Media timeline design.
 Add the same names as **repository secrets** under *Settings → Secrets and
 variables → Actions* for the workflow.
 
-> Why Last.fm and not Spotify directly? Spotify needs an OAuth refresh-token
-> dance and a place to store the rotating token. Last.fm is one API key, one
-> GET. Scrobble Spotify → Last.fm and you keep all your listening history
-> centralised anyway.
+> Why ListenBrainz and not Spotify directly? Spotify needs an OAuth
+> refresh-token dance and a place to store the rotating token; ListenBrainz
+> records Spotify plays itself and serves them with one keyless GET. It replaced
+> Last.fm, which went Pro-only in November 2026 — see `docs/decisions.md`.
 
 ## Posts
 
@@ -129,8 +128,7 @@ Required GitHub repo secrets (*Settings → Secrets and variables → Actions*):
 | ----------------------- | ------------------------------------------ |
 | `CLOUDFLARE_API_TOKEN`  | API token with **Cloudflare Pages: Edit** scope |
 | `CLOUDFLARE_ACCOUNT_ID` | your Cloudflare account ID                 |
-| `LASTFM_API_KEY`        | (also used by the cron refresh step)       |
-| `LASTFM_USERNAME`       | ″                                          |
+| `LISTENBRAINZ_USERNAME` | (also used by the cron refresh step)       |
 | `GOODREADS_USER_ID`     | ″                                          |
 | `LETTERBOXD_USERNAME`   | ″                                          |
 | `SIMKL_CLIENT_ID`       | ″ (series; read on manual runs only)       |
@@ -167,7 +165,7 @@ public/
   admin/                     # Sveltia CMS (index.html + config.yml)
   uploads/                   # CMS-uploaded images
 scripts/
-  fetch-now.mjs              # Last.fm + Goodreads + Letterboxd + Simkl → now + media
+  fetch-now.mjs              # ListenBrainz + Goodreads + Letterboxd + Simkl → now + media
   simkl-token.mjs            # one-off Simkl device login → SIMKL_REFRESH_TOKEN
 .github/workflows/
   deploy.yml                 # push + cron + manual; builds and deploys
