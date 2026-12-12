@@ -5,6 +5,34 @@ Each entry records *what* was decided and *why*, so future changes have context.
 
 ---
 
+## 2026-12-12 — Move listening from Last.fm to ListenBrainz
+
+**Context.** Around 24 November 2026 Last.fm put its whole API behind Pro: every
+method, even `artist.getinfo`, returns 403 with error 33 ("Pro Required"). A
+keyless control gets error 10 instead, so the key was reaching Last.fm and being
+refused on purpose. Fail-soft kept the 24 November scrobble on the Now card for
+over two weeks while CI stayed green.
+
+**Decided:** read listening from ListenBrainz rather than pay for Pro.
+MetaBrainz's scrobble store is open and non-profit, public listens need no key
+or token (nothing to expire or gate), and it records Spotify plays directly, so
+no third-party scrobbler sits in between. Two calls per run — `listens` (200)
+and `playing-now` — with the User-Agent and contact URL its API rules ask for.
+Album grouping, `describeListening()` and the row shape are unchanged.
+
+**Links and art.** Matched listens link to MusicBrainz (the recording for a
+track row, the release group for an album row) and take a 250px Cover Art
+Archive thumbnail built from the match's `caa_id`, with no extra request.
+Unmatched listens get neither, rather than a link to a page with nothing on it.
+
+**Handover.** A successful fetch used to replace `music[]` outright, which on a
+new account would have wiped the pre-switch rows. Rows dated before the oldest
+listen fetched are now carried from the previous snapshot unless a fresh row
+already stands for them, so the Last.fm rows (with their Last.fm links) stay
+until they age out of the window. Last.fm history itself was not imported.
+
+---
+
 ## 2026-11-14 — Read Goodreads through its shelf widget
 
 **Context.** Goodreads retired its public shelf RSS feeds around 28 October 2026:

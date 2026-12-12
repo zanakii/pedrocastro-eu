@@ -30,7 +30,7 @@ installer. `npm run build` is the verification command.
 
 ## The generated data files
 
-`scripts/fetch-now.mjs` pulls Last.fm, Goodreads, Letterboxd, and Simkl into
+`scripts/fetch-now.mjs` pulls ListenBrainz, Goodreads, Letterboxd, and Simkl into
 `now.json` (latest item per type) and `media.json` (up to 5 per type, 3-month
 window). Rules that matter:
 
@@ -48,6 +48,12 @@ window). Rules that matter:
   `startedAt` values are the record, and `media.json`'s `booksSeen` is what tells
   a newly finished book from history. Don't drop or reset it, or the next run
   re-baselines and misses whatever was finished in between.
+- **Listening is ListenBrainz, not Last.fm** (Last.fm went Pro-only around 24
+  November 2026 — every method 403s with error 33). Public listens need no key,
+  just `LISTENBRAINZ_USERNAME` and a User-Agent with a contact URL. Links go to
+  MusicBrainz, art to the Cover Art Archive, both only when the listen is matched.
+  A fetch sees 200 listens; older rows are carried from the previous snapshot
+  (`carryOlderRows`), not dropped.
 - Music rows are album-grouped at 3+ distinct tracks, otherwise per-track;
   `music[]` holds both shapes, discriminated by `kind`. `describeListening()` in
   `src/lib/now.ts` is the single place either shape becomes card text — the
