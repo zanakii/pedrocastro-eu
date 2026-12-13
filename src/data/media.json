@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-13T00:08:20.380Z",
+  "updatedAt": "2026-12-13T11:38:16.631Z",
   "music": [
     {
-      "kind": "album",
-      "album": "Lost Weekend",
-      "artist": "Phoebe Bridgers",
-      "trackCount": 16,
-      "url": "https://www.last.fm/music/Phoebe%20Bridgers/Lost%20Weekend",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0f6bb194fffc2f36fc5b56ff1a160825.jpg",
-      "playedAt": "2026-11-24T17:19:19.000Z",
+      "kind": "track",
+      "track": "Ice In My OJ",
+      "artist": "Hayley Williams",
+      "album": "Ego Death At A Bachelorette Party",
+      "url": "https://musicbrainz.org/recording/cd7ea5c6-5f27-468f-b58d-3d6a8207f87b",
+      "image": "https://coverartarchive.org/release/e81825cd-8e2e-49c4-b85c-1d151138a0d8/42887449224-250.jpg",
+      "playedAt": "2026-12-13T09:58:43.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Femininomenon",
-      "artist": "Chappell Roan",
-      "album": "The Rise and Fall of a Midwest Princess",
-      "url": "https://www.last.fm/music/Chappell%20Roan/_/Femininomenon",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/b3987ea108b929eead2f59fdd3b4a007.jpg",
-      "playedAt": "2026-11-24T14:19:15.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Sprawl II (Mountains Beyond Mountains)",
-      "artist": "Arcade Fire",
-      "album": "The Suburbs (Deluxe)",
-      "url": "https://www.last.fm/music/Arcade%20Fire/_/Sprawl%20II%20(Mountains%20Beyond%20Mountains)",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/75f2439a1fe9cfd221bc6e2af5018ddc.jpg",
-      "playedAt": "2026-11-24T14:13:50.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Model Village",
-      "artist": "IDLES",
-      "album": "Ultra Mono",
-      "url": "https://www.last.fm/music/IDLES/_/Model%20Village",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/82a8c4ee0328e82216879bf690026d88.jpg",
-      "playedAt": "2026-11-24T14:09:54.000Z",
+      "track": "Juicebox",
+      "artist": "The Strokes",
+      "album": "Juicebox",
+      "url": "https://musicbrainz.org/recording/db067411-52bf-4569-942d-93f78dea8f6d",
+      "image": "https://coverartarchive.org/release/3acfe812-b468-3772-bbac-5a0502db04c9/3091747242-250.jpg",
+      "playedAt": "2026-12-12T23:20:09.000Z",
       "nowPlaying": false
     },
     {
       "kind": "album",
-      "album": "9 months & 50 hours",
-      "artist": "Fred again..",
-      "trackCount": 5,
-      "url": "https://www.last.fm/music/Fred%20again../9%20months%20%26%2050%20hours",
-      "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/3b262a0e40590861f3116afeec67f6d6.jpg",
-      "playedAt": "2026-11-23T15:58:41.000Z",
+      "album": "The Girl Of Your Dreams",
+      "artist": "Ashe",
+      "trackCount": 8,
+      "url": null,
+      "image": null,
+      "playedAt": "2026-12-12T21:00:16.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "When A Good Man Cries",
+      "artist": "CMAT",
+      "album": "EURO-COUNTRY",
+      "url": "https://musicbrainz.org/recording/e9f1562a-fb8a-4644-ab95-d05f2e7ce4e9",
+      "image": "https://coverartarchive.org/release/b84a235a-cb49-40b7-ac8d-47cda0d31f11/41582655463-250.jpg",
+      "playedAt": "2026-12-12T20:30:27.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "Rein Me In (with Olivia Dean)",
+      "artist": "Sam Fender, Olivia Dean",
+      "album": "People Watching (Deluxe Edition)",
+      "url": null,
+      "image": null,
+      "playedAt": "2026-12-12T20:25:54.000Z",
       "nowPlaying": false
     }
   ],
@@ -155,9 +155,9 @@
       "show": "The Wire",
       "year": 2002,
       "season": 2,
-      "number": 10,
-      "watchedAt": "2026-11-17T13:05:55.000Z",
-      "episode": "Storm Warnings",
+      "number": 12,
+      "watchedAt": "2026-11-22T20:23:07.000Z",
+      "episode": "Port in a Storm",
       "simkl": 8902,
       "url": "https://simkl.com/tv/8902/the-wire",
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/41/419191d030211db_c.webp&q=90"
@@ -207,5 +207,5 @@
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/11/116270662d150894ff_c.webp&q=90"
     }
   ],
-  "seriesActivity": "2026-11-17T13:05:55.000Z"
+  "seriesActivity": "2026-11-22T20:23:07.000Z"
 }

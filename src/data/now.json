@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T00:08:20.380Z",
+  "updatedAt": "2026-12-13T11:38:16.631Z",
   "listening": {
-    "kind": "album",
-    "album": "Lost Weekend",
-    "artist": "Phoebe Bridgers",
-    "trackCount": 16,
-    "url": "https://www.last.fm/music/Phoebe%20Bridgers/Lost%20Weekend",
-    "image": "https://lastfm-img.freetls.fastly.net/i/u/300x300/0f6bb194fffc2f36fc5b56ff1a160825.jpg",
-    "playedAt": "2026-11-24T17:19:19.000Z",
+    "kind": "track",
+    "track": "Ice In My OJ",
+    "artist": "Hayley Williams",
+    "album": "Ego Death At A Bachelorette Party",
+    "url": "https://musicbrainz.org/recording/cd7ea5c6-5f27-468f-b58d-3d6a8207f87b",
+    "image": "https://coverartarchive.org/release/e81825cd-8e2e-49c4-b85c-1d151138a0d8/42887449224-250.jpg",
+    "playedAt": "2026-12-13T09:58:43.000Z",
     "nowPlaying": false
   },
   "reading": {
@@ -30,9 +30,9 @@
     "show": "The Wire",
     "year": 2002,
     "season": 2,
-    "number": 10,
-    "watchedAt": "2026-11-17T13:05:55.000Z",
-    "episode": "Storm Warnings",
+    "number": 12,
+    "watchedAt": "2026-11-22T20:23:07.000Z",
+    "episode": "Port in a Storm",
     "simkl": 8902,
     "url": "https://simkl.com/tv/8902/the-wire",
     "image": "https://wsrv.nl/?url=https://simkl.in/posters/41/419191d030211db_c.webp&q=90"
