@@ -179,12 +179,45 @@ function groupAlbums(tracks) {
   return out;
 }
 
+// One attempt. Throws with `retry` set when a second try could plausibly
+// succeed: a network error, a 5xx or 429, or a page that isn't JSON. On 13
+// December 2026 a run got an HTML page with a 200 status, presumably a
+// maintenance or error page, and since GitHub's cron fires far less often than
+// every four hours, that one reply left the card stale for most of a day.
+async function listenbrainzAttempt(url, path) {
+  let res;
+  try {
+    res = await fetch(url, { headers: { 'user-agent': LISTENBRAINZ_UA } });
+  } catch (err) {
+    throw Object.assign(new Error(`ListenBrainz network error on ${path}: ${err.message}`), { retry: true });
+  }
+  const type = res.headers.get('content-type') ?? '';
+  const retry = res.status >= 500 || res.status === 429 || !type.includes('json');
+  if (!res.ok || !type.includes('json')) {
+    const body = await res.text().catch(() => '');
+    const title = body.match(/<title>([^<]*)/i)?.[1]?.trim();
+    const what = title ? `page "${title}"` : type || 'no content type';
+    throw Object.assign(new Error(`ListenBrainz ${res.status} on ${path} (${what})`), { retry });
+  }
+  return res.json();
+}
+
+const LISTENBRAINZ_RETRY_MS = 5000;
+
+// A retryable failure gets exactly one more try, so a bad moment costs one
+// extra request rather than the whole run. A 4xx such as an unknown user isn't
+// retried: it would only fail the same way.
 async function listenbrainzGet(path, params = {}) {
   const url = new URL(path, LISTENBRAINZ_API);
   for (const [key, value] of Object.entries(params)) url.searchParams.set(key, value);
-  const res = await fetch(url, { headers: { 'user-agent': LISTENBRAINZ_UA } });
-  if (!res.ok) throw new Error(`ListenBrainz ${res.status} on ${path}`);
-  return res.json();
+  try {
+    return await listenbrainzAttempt(url, path);
+  } catch (err) {
+    if (!err.retry) throw err;
+    console.warn(`[feeds] ${err.message}; retrying once`);
+    await new Promise((resolve) => setTimeout(resolve, LISTENBRAINZ_RETRY_MS));
+    return listenbrainzAttempt(url, path);
+  }
 }
 
 // What a row stands for: an album row is its album, a track row its track.
