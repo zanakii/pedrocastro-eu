@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-14T06:26:07.723Z",
+  "updatedAt": "2026-12-15T05:08:07.253Z",
   "listening": {
     "kind": "track",
-    "track": "Next Exit",
-    "artist": "Vacations",
-    "album": "Next Exit",
-    "url": "https://musicbrainz.org/recording/6b3aa2cf-de3d-4b3b-8d96-8113251b9990",
-    "image": "https://coverartarchive.org/release/be9ebd3f-3ebc-48bf-af8e-7aead0d81d38/37759961601-250.jpg",
-    "playedAt": "2026-12-13T19:37:55.000Z",
+    "track": "Sisters With Me",
+    "artist": "Tom Misch",
+    "album": "Full Circle",
+    "url": "https://musicbrainz.org/recording/c6361244-b2db-4009-bf9e-8ec61bab1e4e",
+    "image": "https://coverartarchive.org/release/d52ac20b-83c9-4786-9a88-36f3e60307a0/44242353448-250.jpg",
+    "playedAt": "2026-12-14T16:04:04.000Z",
     "nowPlaying": false
   },
   "reading": {
