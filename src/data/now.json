@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-15T12:37:43.835Z",
+  "updatedAt": "2026-12-16T03:44:14.136Z",
   "listening": {
-    "kind": "track",
-    "track": "Sisters With Me",
-    "artist": "Tom Misch",
-    "album": "Full Circle",
-    "url": "https://musicbrainz.org/recording/c6361244-b2db-4009-bf9e-8ec61bab1e4e",
-    "image": "https://coverartarchive.org/release/d52ac20b-83c9-4786-9a88-36f3e60307a0/44242353448-250.jpg",
-    "playedAt": "2026-12-14T16:04:04.000Z",
+    "kind": "album",
+    "album": "NEVER ENOUGH",
+    "artist": "Turnstile",
+    "trackCount": 3,
+    "url": "https://musicbrainz.org/release-group/58310aac-65aa-492e-83fb-ec50c58e5a1d",
+    "image": "https://coverartarchive.org/release/eb6dfb1c-9b0a-422a-852e-c0cf915eaa3c/42216123044-250.jpg",
+    "playedAt": "2026-12-15T23:50:48.000Z",
     "nowPlaying": false
   },
   "reading": {
