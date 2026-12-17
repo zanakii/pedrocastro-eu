@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T05:52:48.207Z",
+  "updatedAt": "2026-12-17T15:05:07.957Z",
   "listening": {
-    "kind": "album",
-    "album": "Golden Hour",
-    "artist": "Kacey Musgraves",
-    "trackCount": 6,
-    "url": "https://musicbrainz.org/release-group/56713bde-f9de-4097-bbe3-41d9d7af32c4",
-    "image": "https://coverartarchive.org/release/202f12e4-df4e-4816-853d-991dd9119e47/35843409674-250.jpg",
-    "playedAt": "2026-12-16T17:26:55.000Z",
+    "kind": "track",
+    "track": "Evil Spawn",
+    "artist": "Waxahatchee",
+    "album": "Tigers Blood",
+    "url": "https://musicbrainz.org/recording/5eebb212-a142-4fe3-b601-a2185c8bf1da",
+    "image": "https://coverartarchive.org/release/6217d90e-9517-445c-9396-c7862ed2a143/37729521341-250.jpg",
+    "playedAt": "2026-12-17T10:59:58.000Z",
     "nowPlaying": false
   },
   "reading": {
