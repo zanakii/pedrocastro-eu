@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T15:00:29.686Z",
+  "updatedAt": "2026-12-18T20:31:22.515Z",
   "listening": {
     "kind": "album",
-    "album": "Saint Cloud +3",
-    "artist": "Waxahatchee",
-    "trackCount": 12,
-    "url": "https://musicbrainz.org/release-group/38b46e05-894f-432a-97cb-a3a1219c14bd",
-    "image": "https://coverartarchive.org/release/8851cb63-eefe-4c3f-965c-18c75e716340/25857892213-250.jpg",
-    "playedAt": "2026-12-18T10:54:27.000Z",
+    "album": "Heard It In A Past Life",
+    "artist": "Maggie Rogers",
+    "trackCount": 9,
+    "url": "https://musicbrainz.org/release-group/c5b4c5f6-ff03-4473-bc33-566797ec5bcb",
+    "image": "https://coverartarchive.org/release/f3e4c7f8-3047-45c7-a516-b735b37ef0cc/22132150154-250.jpg",
+    "playedAt": "2026-12-18T19:34:31.000Z",
     "nowPlaying": false
   },
   "reading": {
