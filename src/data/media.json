@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-18T20:31:22.515Z",
+  "updatedAt": "2026-12-19T05:13:04.257Z",
   "music": [
     {
       "kind": "album",
       "album": "Heard It In A Past Life",
       "artist": "Maggie Rogers",
-      "trackCount": 9,
+      "trackCount": 11,
       "url": "https://musicbrainz.org/release-group/c5b4c5f6-ff03-4473-bc33-566797ec5bcb",
-      "image": "https://coverartarchive.org/release/f3e4c7f8-3047-45c7-a516-b735b37ef0cc/22132150154-250.jpg",
-      "playedAt": "2026-12-18T19:34:31.000Z",
+      "image": "https://coverartarchive.org/release/acb0f8be-a059-487d-aef5-0a48767cbfab/22565653703-250.jpg",
+      "playedAt": "2026-12-18T19:42:15.000Z",
       "nowPlaying": false
     },
     {
