@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-19T14:10:56.687Z",
+  "updatedAt": "2026-12-19T19:50:16.486Z",
   "listening": {
     "kind": "album",
-    "album": "Flatland Forever",
-    "artist": "Flatland Cavalry",
-    "trackCount": 14,
-    "url": "https://musicbrainz.org/release-group/c0a6f3f0-e831-44b2-aa02-bd924939fcde",
-    "image": "https://coverartarchive.org/release/18c55eb5-c219-4459-aa03-9444bf2d4e69/33980802402-250.jpg",
-    "playedAt": "2026-12-19T12:46:36.000Z",
+    "album": "Wade Bowen",
+    "artist": "Wade Bowen",
+    "trackCount": 7,
+    "url": "https://musicbrainz.org/release-group/c05de2da-610d-4f2a-be4f-072c43681252",
+    "image": "https://coverartarchive.org/release/02190127-936f-425a-ac2c-5a4cee75e912/8690963500-250.jpg",
+    "playedAt": "2026-12-19T18:39:54.000Z",
     "nowPlaying": false
   },
   "reading": {
