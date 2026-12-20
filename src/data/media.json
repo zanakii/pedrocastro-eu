@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-19T23:01:19.235Z",
+  "updatedAt": "2026-12-20T05:00:27.678Z",
   "music": [
     {
       "kind": "track",
-      "track": "Sundown (feat. Wade Bowen)",
-      "artist": "DERYL DODD, Wade Bowen",
-      "album": "Long Hard Ride",
-      "url": "https://musicbrainz.org/recording/0be23bb5-8a98-4c5d-a9c6-4e4b9f3fb61f",
+      "track": "Running out of Time",
+      "artist": "Casey Donahew, Pat Green, Randy Rogers, Wade Bowen",
+      "album": "Running out of Time",
+      "url": "https://musicbrainz.org/recording/07aee427-6be6-4f06-a897-697115176150",
       "image": null,
-      "playedAt": "2026-12-19T20:49:57.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Rain",
-      "artist": "Wade Bowen",
-      "album": "Rain",
-      "url": "https://musicbrainz.org/recording/a9836c23-58b7-4491-998c-fcfdabe14766",
-      "image": "https://coverartarchive.org/release/a38db5e1-f327-4a51-ab8a-5543508577be/46281606094-250.jpg",
-      "playedAt": "2026-12-19T20:45:39.000Z",
+      "playedAt": "2026-12-19T23:48:05.000Z",
       "nowPlaying": false
     },
     {
       "kind": "album",
-      "album": "Hold My Beer, Vol. 2",
+      "album": "Watch This",
       "artist": "Randy Rogers, Wade Bowen",
       "trackCount": 3,
-      "url": "https://musicbrainz.org/release-group/c9e3c54c-e9c4-415c-a29f-b139733598db",
-      "image": "https://coverartarchive.org/release/44175e7e-bca9-4230-a972-6a4160eb0db2/37083675368-250.jpg",
-      "playedAt": "2026-12-19T20:41:37.000Z",
+      "url": "https://musicbrainz.org/release-group/02de5ccb-9a0e-4270-96ee-5b51a8f04c4b",
+      "image": "https://coverartarchive.org/release/0ca7300f-5ab3-4d86-857a-a40d84690869/44064830484-250.jpg",
+      "playedAt": "2026-12-19T22:26:13.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "You Had Me At My Best",
+      "track": "In the Garden",
       "artist": "Wade Bowen",
-      "album": "If We Ever Make It Home",
-      "url": "https://musicbrainz.org/recording/baf35b4f-21e9-4330-8fba-6158ac8bb1e3",
-      "image": "https://coverartarchive.org/release/487975cf-c356-4b26-9242-46345f95bcf7/26647353866-250.jpg",
-      "playedAt": "2026-12-19T20:37:37.000Z",
+      "album": "Then Sings My Soul…Songs for My Mother",
+      "url": "https://musicbrainz.org/recording/c1629955-3bad-4e8f-95e1-bf859236f4a0",
+      "image": null,
+      "playedAt": "2026-12-19T22:21:02.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Mood Ring",
+      "track": "It's All Over Town",
       "artist": "Wade Bowen",
       "album": "Lost Hotel",
-      "url": "https://musicbrainz.org/recording/20f9dcfe-1ad9-4474-aea5-7c2c3958f378",
+      "url": "https://musicbrainz.org/recording/baf8f8fb-d213-4018-8382-eaf36973f5ed",
       "image": "https://coverartarchive.org/release/9dcc8fd9-c24f-427a-b738-1c2acc567cfc/25371340398-250.jpg",
-      "playedAt": "2026-12-19T20:33:19.000Z",
+      "playedAt": "2026-12-19T22:17:41.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "Trouble",
+      "artist": "Wade Bowen",
+      "album": "If We Ever Make It Home",
+      "url": "https://musicbrainz.org/recording/00af9a20-ca4e-4b79-8e0b-30c9b389ae03",
+      "image": "https://coverartarchive.org/release/487975cf-c356-4b26-9242-46345f95bcf7/26647353866-250.jpg",
+      "playedAt": "2026-12-19T22:13:01.000Z",
       "nowPlaying": false
     }
   ],
@@ -80,13 +80,6 @@
       "url": "https://www.goodreads.com/book/show/50202953",
       "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1773750050l/50202953._SY475_.jpg",
       "readAt": "2026-10-04T00:00:00.000Z"
-    },
-    {
-      "title": "Beartown - A cidade dos grandes sonhos",
-      "author": "Fredrik Backman",
-      "url": "https://www.goodreads.com/book/show/58143817",
-      "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1621884818l/58143817._SY475_.jpg",
-      "readAt": "2026-09-20T00:00:00.000Z"
     }
   ],
   "booksSeen": [
