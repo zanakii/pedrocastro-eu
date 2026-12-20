@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T14:32:54.578Z",
+  "updatedAt": "2026-12-20T20:05:36.017Z",
   "listening": {
     "kind": "track",
-    "track": "Running out of Time",
-    "artist": "Casey Donahew, Pat Green, Randy Rogers, Wade Bowen",
-    "album": "Running out of Time",
-    "url": "https://musicbrainz.org/recording/07aee427-6be6-4f06-a897-697115176150",
-    "image": null,
-    "playedAt": "2026-12-19T23:48:05.000Z",
+    "track": "Apple",
+    "artist": "Charli xcx",
+    "album": "BRAT",
+    "url": "https://musicbrainz.org/recording/85cc72aa-2e66-45fc-bc02-ce2ec036f82b",
+    "image": "https://coverartarchive.org/release/ab55ac76-eee5-4f89-ac14-7bb9aa837bc8/44951744950-250.jpg",
+    "playedAt": "2026-12-20T18:47:03.000Z",
     "nowPlaying": false
   },
   "reading": {
