@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T11:29:06.512Z",
+  "updatedAt": "2026-12-23T18:28:10.228Z",
   "listening": {
-    "kind": "album",
-    "album": "Punisher",
+    "kind": "track",
+    "track": "the governor’s waltz",
     "artist": "Phoebe Bridgers",
-    "trackCount": 4,
-    "url": "https://musicbrainz.org/release-group/cf75fd5a-ca84-4371-94d7-27410360f06b",
-    "image": "https://coverartarchive.org/release/053dc03a-871e-40cf-80fa-e079b0b8a52b/26238957233-250.jpg",
-    "playedAt": "2026-12-23T10:53:03.000Z",
+    "album": "lost demos",
+    "url": "https://musicbrainz.org/recording/0d3e3ca6-6f00-4647-a5aa-05f4bf9a6f35",
+    "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
+    "playedAt": "2026-12-23T12:27:02.000Z",
     "nowPlaying": false
   },
   "reading": {
@@ -30,9 +30,9 @@
     "show": "The Wire",
     "year": 2002,
     "season": 3,
-    "number": 2,
-    "watchedAt": "2026-12-13T21:33:01.000Z",
-    "episode": "All Due Respect",
+    "number": 8,
+    "watchedAt": "2026-12-23T13:57:49.000Z",
+    "episode": "Moral Midgetry",
     "simkl": 8902,
     "url": "https://simkl.com/tv/8902/the-wire",
     "image": "https://wsrv.nl/?url=https://simkl.in/posters/41/419191d030211db_c.webp&q=90"

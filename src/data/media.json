@@ -1,14 +1,24 @@
 {
-  "updatedAt": "2026-12-23T11:29:06.512Z",
+  "updatedAt": "2026-12-23T18:28:10.228Z",
   "music": [
+    {
+      "kind": "track",
+      "track": "the governor’s waltz",
+      "artist": "Phoebe Bridgers",
+      "album": "lost demos",
+      "url": "https://musicbrainz.org/recording/0d3e3ca6-6f00-4647-a5aa-05f4bf9a6f35",
+      "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
+      "playedAt": "2026-12-23T12:27:02.000Z",
+      "nowPlaying": false
+    },
     {
       "kind": "album",
       "album": "Punisher",
       "artist": "Phoebe Bridgers",
-      "trackCount": 4,
+      "trackCount": 11,
       "url": "https://musicbrainz.org/release-group/cf75fd5a-ca84-4371-94d7-27410360f06b",
       "image": "https://coverartarchive.org/release/053dc03a-871e-40cf-80fa-e079b0b8a52b/26238957233-250.jpg",
-      "playedAt": "2026-12-23T10:53:03.000Z",
+      "playedAt": "2026-12-23T12:23:49.000Z",
       "nowPlaying": false
     },
     {
@@ -39,16 +49,6 @@
       "url": "https://musicbrainz.org/recording/142cafc8-dccc-4360-bc47-bc6e44f661e3",
       "image": "https://coverartarchive.org/release/c6d6f037-3390-4961-b8d2-d4ec5d386d8e/39794361588-250.jpg",
       "playedAt": "2026-12-23T10:30:40.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "The Sound",
-      "artist": "The 1975",
-      "album": "I like it when you sleep, for you are so beautiful yet so unaware of it",
-      "url": "https://musicbrainz.org/recording/0f77ae19-97e5-476b-ad1d-6642552d5890",
-      "image": "https://coverartarchive.org/release/00dcdc68-80fd-4628-b3f2-c0b023e76898/32789055426-250.jpg",
-      "playedAt": "2026-12-23T09:40:50.000Z",
       "nowPlaying": false
     }
   ],
@@ -148,9 +148,9 @@
       "show": "The Wire",
       "year": 2002,
       "season": 3,
-      "number": 2,
-      "watchedAt": "2026-12-13T21:33:01.000Z",
-      "episode": "All Due Respect",
+      "number": 8,
+      "watchedAt": "2026-12-23T13:57:49.000Z",
+      "episode": "Moral Midgetry",
       "simkl": 8902,
       "url": "https://simkl.com/tv/8902/the-wire",
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/41/419191d030211db_c.webp&q=90"
@@ -200,5 +200,5 @@
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/11/116270662d150894ff_c.webp&q=90"
     }
   ],
-  "seriesActivity": "2026-12-13T21:33:01.000Z"
+  "seriesActivity": "2026-12-23T13:58:01.000Z"
 }
