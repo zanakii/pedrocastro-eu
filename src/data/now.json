@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T00:29:28.761Z",
+  "updatedAt": "2026-12-23T11:29:06.512Z",
   "listening": {
     "kind": "album",
-    "album": "Lost Weekend",
+    "album": "Punisher",
     "artist": "Phoebe Bridgers",
-    "trackCount": 13,
-    "url": "https://musicbrainz.org/release-group/706578f8-fb48-47f2-806d-a047dc408332",
-    "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
-    "playedAt": "2026-12-22T22:46:32.000Z",
+    "trackCount": 4,
+    "url": "https://musicbrainz.org/release-group/cf75fd5a-ca84-4371-94d7-27410360f06b",
+    "image": "https://coverartarchive.org/release/053dc03a-871e-40cf-80fa-e079b0b8a52b/26238957233-250.jpg",
+    "playedAt": "2026-12-23T10:53:03.000Z",
     "nowPlaying": false
   },
   "reading": {
