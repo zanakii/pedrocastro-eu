@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:19:59.768Z",
+  "updatedAt": "2026-12-23T00:29:28.761Z",
   "music": [
     {
       "kind": "album",
@@ -7,8 +7,8 @@
       "artist": "Phoebe Bridgers",
       "trackCount": 13,
       "url": "https://musicbrainz.org/release-group/706578f8-fb48-47f2-806d-a047dc408332",
-      "image": "https://coverartarchive.org/release/ff3d5ba9-c7ab-41a5-86bd-9ceb7e1f9bd1/45477849028-250.jpg",
-      "playedAt": "2026-12-22T16:00:46.000Z",
+      "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
+      "playedAt": "2026-12-22T22:46:32.000Z",
       "nowPlaying": false
     },
     {
