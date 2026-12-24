@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T18:59:37.317Z",
+  "updatedAt": "2026-12-24T00:21:58.290Z",
   "listening": {
-    "kind": "track",
-    "track": "the governor’s waltz",
-    "artist": "Phoebe Bridgers",
-    "album": "lost demos",
-    "url": "https://musicbrainz.org/recording/0d3e3ca6-6f00-4647-a5aa-05f4bf9a6f35",
-    "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
-    "playedAt": "2026-12-23T12:27:02.000Z",
+    "kind": "album",
+    "album": "Sunshine",
+    "artist": "Jungle",
+    "trackCount": 3,
+    "url": "https://musicbrainz.org/release-group/0e446f39-1c6c-4ab7-a926-7d0cd92d0529",
+    "image": "https://coverartarchive.org/release/c88f9195-ae1e-408b-829a-ad85d1e373c7/44685240210-250.jpg",
+    "playedAt": "2026-12-23T19:29:14.000Z",
     "nowPlaying": false
   },
   "reading": {
