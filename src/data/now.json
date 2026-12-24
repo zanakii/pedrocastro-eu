@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T11:29:23.845Z",
+  "updatedAt": "2026-12-24T18:44:38.559Z",
   "listening": {
     "kind": "album",
-    "album": "Sunshine",
-    "artist": "Jungle",
-    "trackCount": 3,
-    "url": "https://musicbrainz.org/release-group/0e446f39-1c6c-4ab7-a926-7d0cd92d0529",
-    "image": "https://coverartarchive.org/release/c88f9195-ae1e-408b-829a-ad85d1e373c7/44685240210-250.jpg",
-    "playedAt": "2026-12-23T19:29:14.000Z",
+    "album": "Happiness Anytime",
+    "artist": "Leon Bridges",
+    "trackCount": 5,
+    "url": "https://musicbrainz.org/release-group/6bf5c44a-3f9c-418d-a027-0428c1fb5412",
+    "image": "https://coverartarchive.org/release/5d12c625-051e-4d3f-91eb-2f906f9d6ada/45680572932-250.jpg",
+    "playedAt": "2026-12-23T19:29:56.000Z",
     "nowPlaying": false
   },
   "reading": {
