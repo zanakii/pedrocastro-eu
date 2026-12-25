@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-24T18:44:38.559Z",
+  "updatedAt": "2026-12-25T00:15:12.363Z",
   "listening": {
-    "kind": "album",
-    "album": "Happiness Anytime",
-    "artist": "Leon Bridges",
-    "trackCount": 5,
-    "url": "https://musicbrainz.org/release-group/6bf5c44a-3f9c-418d-a027-0428c1fb5412",
-    "image": "https://coverartarchive.org/release/5d12c625-051e-4d3f-91eb-2f906f9d6ada/45680572932-250.jpg",
-    "playedAt": "2026-12-23T19:29:56.000Z",
+    "kind": "track",
+    "track": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+    "artist": "John Legend, Kelly Clarkson",
+    "album": "A Legendary Christmas",
+    "url": null,
+    "image": null,
+    "playedAt": "2026-12-24T13:46:35.000Z",
     "nowPlaying": false
   },
   "reading": {
@@ -18,13 +18,13 @@
     "startedAt": "2026-12-10T03:01:08.047Z"
   },
   "watching": {
-    "title": "My Salinger Year",
-    "year": "2020",
-    "rating": 4,
+    "title": "Jumanji: Open World",
+    "year": "2026",
+    "rating": 1,
     "rewatch": false,
-    "url": "https://letterboxd.com/film/my-salinger-year/",
-    "poster": "https://a.ltrbxd.com/resized/film-poster/5/4/6/7/6/1/546761-my-salinger-year-0-600-0-900-crop.jpg?v=42eb9ff55e",
-    "watchedAt": "2026-12-07T00:00:00.000Z"
+    "url": "https://letterboxd.com/film/jumanji-open-world/",
+    "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/2/0/5/1145205-jumanji-open-world-0-600-0-900-crop.jpg?v=af212eb3b5",
+    "watchedAt": "2026-12-24T00:00:00.000Z"
   },
   "series": {
     "show": "The Wire",

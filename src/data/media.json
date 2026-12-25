@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-24T18:44:38.559Z",
+  "updatedAt": "2026-12-25T00:15:12.363Z",
   "music": [
     {
-      "kind": "album",
-      "album": "Happiness Anytime",
-      "artist": "Leon Bridges",
-      "trackCount": 5,
-      "url": "https://musicbrainz.org/release-group/6bf5c44a-3f9c-418d-a027-0428c1fb5412",
-      "image": "https://coverartarchive.org/release/5d12c625-051e-4d3f-91eb-2f906f9d6ada/45680572932-250.jpg",
-      "playedAt": "2026-12-23T19:29:56.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "album",
-      "album": "Sunshine",
-      "artist": "Jungle",
-      "trackCount": 3,
-      "url": "https://musicbrainz.org/release-group/0e446f39-1c6c-4ab7-a926-7d0cd92d0529",
-      "image": "https://coverartarchive.org/release/c88f9195-ae1e-408b-829a-ad85d1e373c7/44685240210-250.jpg",
-      "playedAt": "2026-12-23T19:29:14.000Z",
+      "kind": "track",
+      "track": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
+      "artist": "John Legend, Kelly Clarkson",
+      "album": "A Legendary Christmas",
+      "url": null,
+      "image": null,
+      "playedAt": "2026-12-24T13:46:35.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Hideout",
-      "artist": "Parcels",
-      "album": "Hideout",
-      "url": "https://musicbrainz.org/recording/08b0b166-4369-4260-95fc-4ca6004abf92",
-      "image": "https://coverartarchive.org/release/b01bc97b-730b-4219-91b9-2514b3fb5988/24820516216-250.jpg",
-      "playedAt": "2026-12-23T19:23:12.000Z",
+      "track": "Oh Santa! (feat. Ariana Grande & Jennifer Hudson)",
+      "artist": "Mariah Carey, Ariana Grande, Jennifer Hudson",
+      "album": "Mariah Carey's Magical Christmas Special (Apple TV+ Original Soundtrack)",
+      "url": null,
+      "image": null,
+      "playedAt": "2026-12-24T13:42:56.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Winter Woman.",
-      "artist": "RAYE",
-      "album": "THIS MUSIC MAY CONTAIN HOPE.",
-      "url": "https://musicbrainz.org/recording/8e5dd210-743f-4fd8-94c7-b2f23a7d8da6",
-      "image": "https://coverartarchive.org/release/06348de9-a1be-4996-88fd-9bbceb6d779a/44454116000-250.jpg",
-      "playedAt": "2026-12-23T19:16:07.000Z",
+      "track": "Jingle Bell Rock",
+      "artist": "Bobby Helms",
+      "album": "Jingle Bell Rock/Captain Santa Claus (And His Reindeer Space Patrol)",
+      "url": "https://musicbrainz.org/recording/b1a0a2c1-e144-4151-bf09-47079738095e",
+      "image": "https://coverartarchive.org/release/77e60c3e-2d4f-427c-aa8a-6c60f5415b30/15424773186-250.jpg",
+      "playedAt": "2026-12-24T13:39:35.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "West End Girl",
-      "artist": "Lily Allen",
-      "album": "West End Girl",
-      "url": "https://musicbrainz.org/recording/77d60498-ddd6-46f7-a885-445ea257ab27",
-      "image": "https://coverartarchive.org/release/b64b90fe-a7d4-42a2-af02-cc6c4a047c6e/43373915894-250.jpg",
-      "playedAt": "2026-12-23T19:08:13.000Z",
+      "track": "take me home (4 christmas)",
+      "artist": "Olivia Rodrigo",
+      "album": "take me home (4 christmas)",
+      "url": null,
+      "image": null,
+      "playedAt": "2026-12-24T13:36:24.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "Joy to the World",
+      "artist": "Aretha Franklin",
+      "album": "Vintage Christmas Classics",
+      "url": "https://musicbrainz.org/recording/120d35fe-a527-4617-92a1-14a24c017a2f",
+      "image": "https://coverartarchive.org/release/c28e958a-a6e7-4460-9b00-0cdbbcb60792/23944997349-250.jpg",
+      "playedAt": "2026-12-24T13:33:18.000Z",
       "nowPlaying": false
     }
   ],
@@ -98,6 +98,15 @@
   ],
   "films": [
     {
+      "title": "Jumanji: Open World",
+      "year": "2026",
+      "rating": 1,
+      "rewatch": false,
+      "url": "https://letterboxd.com/film/jumanji-open-world/",
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/4/5/2/0/5/1145205-jumanji-open-world-0-600-0-900-crop.jpg?v=af212eb3b5",
+      "watchedAt": "2026-12-24T00:00:00.000Z"
+    },
+    {
       "title": "My Salinger Year",
       "year": "2020",
       "rating": 4,
@@ -131,15 +140,6 @@
       "rewatch": false,
       "url": "https://letterboxd.com/film/the-mandalorian-and-grogu/",
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/1/0/7/3/1111073-star-wars-the-mandalorian-and-grogu-0-600-0-900-crop.jpg?v=5da24e2cba",
-      "watchedAt": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "title": "Backrooms",
-      "year": "2026",
-      "rating": 2.5,
-      "rewatch": false,
-      "url": "https://letterboxd.com/film/backrooms-2026/",
-      "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/6/4/1/9/976419-backrooms-2026-0-600-0-900-crop.jpg?v=f7a99e3fc8",
       "watchedAt": "2026-11-27T00:00:00.000Z"
     }
   ],
