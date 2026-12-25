@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T06:13:22.317Z",
+  "updatedAt": "2026-12-25T15:44:15.690Z",
   "listening": {
     "kind": "track",
-    "track": "Baby, It's Cold Outside (feat. Kelly Clarkson)",
-    "artist": "John Legend, Kelly Clarkson",
-    "album": "A Legendary Christmas",
-    "url": null,
-    "image": null,
-    "playedAt": "2026-12-24T13:46:35.000Z",
+    "track": "Let It Happen",
+    "artist": "Tame Impala",
+    "album": "Currents",
+    "url": "https://musicbrainz.org/recording/b85f7f6d-813a-4ebc-8a1d-5998ab02be9a",
+    "image": "https://coverartarchive.org/release/8e7746ca-7832-41b2-a731-de5b0010f37d/13249592911-250.jpg",
+    "playedAt": "2026-12-25T03:02:29.000Z",
     "nowPlaying": false
   },
   "reading": {
