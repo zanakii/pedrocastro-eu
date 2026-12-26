@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-26T05:53:33.808Z",
+  "updatedAt": "2026-12-26T14:54:52.805Z",
   "music": [
+    {
+      "kind": "track",
+      "track": "The Adults Are Talking",
+      "artist": "The Strokes",
+      "album": "The New Abnormal",
+      "url": "https://musicbrainz.org/recording/57b269a0-99eb-4b31-a4d4-ff311f965a3e",
+      "image": "https://coverartarchive.org/release/5437ab7a-68a0-423b-9e7f-5b408debb30e/25898776560-250.jpg",
+      "playedAt": "2026-12-26T12:02:01.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "Texas Sun",
+      "artist": "Khruangbin, Leon Bridges",
+      "album": "Texas Sun",
+      "url": "https://musicbrainz.org/recording/07dfe5d3-0b50-4a60-b4ec-5e648eecdf5c",
+      "image": "https://coverartarchive.org/release/545683b4-6ba2-4992-bbfc-db8f8f2785c9/24787499702-250.jpg",
+      "playedAt": "2026-12-26T09:53:46.000Z",
+      "nowPlaying": false
+    },
     {
       "kind": "track",
       "track": "Let It Happen",
@@ -29,26 +49,6 @@
       "url": "https://musicbrainz.org/release-group/15c3b397-9652-4537-a14b-7eb8489092ff",
       "image": "https://coverartarchive.org/release/e81825cd-8e2e-49c4-b85c-1d151138a0d8/42887449224-250.jpg",
       "playedAt": "2026-12-25T02:56:27.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Bovine Excision",
-      "artist": "Samia",
-      "album": "Bloodless",
-      "url": "https://musicbrainz.org/recording/2cf7b8b2-0abb-46f7-bd21-e73145f39ce6",
-      "image": "https://coverartarchive.org/release/451ffd15-fcc5-4c8b-b349-786f5ec7bb4f/41862886368-250.jpg",
-      "playedAt": "2026-12-25T02:49:53.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Ice Cold",
-      "artist": "Waxahatchee",
-      "album": "Tigers Blood",
-      "url": "https://musicbrainz.org/recording/5cbe56a6-4785-42a0-aba1-b3ff4e080d2b",
-      "image": "https://coverartarchive.org/release/6217d90e-9517-445c-9396-c7862ed2a143/37729521341-250.jpg",
-      "playedAt": "2026-12-25T02:47:11.000Z",
       "nowPlaying": false
     }
   ],
