@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T23:40:21.962Z",
+  "updatedAt": "2026-12-27T05:45:39.847Z",
   "listening": {
-    "kind": "track",
-    "track": "I've Been In Love",
-    "artist": "Jungle, Channel Tres",
-    "album": "Volcano",
-    "url": null,
-    "image": null,
-    "playedAt": "2026-12-26T22:47:22.000Z",
+    "kind": "album",
+    "album": "Stranger in the Alps",
+    "artist": "Phoebe Bridgers",
+    "trackCount": 6,
+    "url": "https://musicbrainz.org/release-group/0dac7ff9-b4d1-423e-bf6b-7d194abb0e14",
+    "image": "https://coverartarchive.org/release/a9d7c858-0395-4f55-ba32-dc657b42ef4a/17383551025-250.jpg",
+    "playedAt": "2026-12-27T00:21:35.000Z",
     "nowPlaying": false
   },
   "reading": {
