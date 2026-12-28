@@ -1,54 +1,54 @@
 {
-  "updatedAt": "2026-12-28T06:33:50.979Z",
+  "updatedAt": "2026-12-28T19:01:01.212Z",
   "music": [
     {
       "kind": "album",
-      "album": "Stranger in the Alps",
+      "album": "you seem pretty sad for a girl so in love",
+      "artist": "Olivia Rodrigo",
+      "trackCount": 12,
+      "url": "https://musicbrainz.org/release-group/4c4eee61-da1e-4115-8eb9-07e5b671fefe",
+      "image": "https://coverartarchive.org/release/01127828-0a50-47ff-b7a5-208bc6610ac8/45375084984-250.jpg",
+      "playedAt": "2026-12-28T11:09:52.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "track",
+      "track": "what’s wrong with me",
+      "artist": "Olivia Rodrigo, Robert Smith",
+      "album": "you seem pretty sad for a girl so in love",
+      "url": "https://musicbrainz.org/recording/3dd03e34-af79-483d-96ac-ad4ab10c1331",
+      "image": "https://coverartarchive.org/release/01127828-0a50-47ff-b7a5-208bc6610ac8/45375084984-250.jpg",
+      "playedAt": "2026-12-28T10:57:15.000Z",
+      "nowPlaying": false
+    },
+    {
+      "kind": "album",
+      "album": "Punisher",
       "artist": "Phoebe Bridgers",
-      "trackCount": 7,
-      "url": "https://musicbrainz.org/release-group/0dac7ff9-b4d1-423e-bf6b-7d194abb0e14",
-      "image": "https://coverartarchive.org/release/a9d7c858-0395-4f55-ba32-dc657b42ef4a/17383551025-250.jpg",
-      "playedAt": "2026-12-27T19:32:25.000Z",
+      "trackCount": 11,
+      "url": "https://musicbrainz.org/release-group/cf75fd5a-ca84-4371-94d7-27410360f06b",
+      "image": "https://coverartarchive.org/release/053dc03a-871e-40cf-80fa-e079b0b8a52b/26238957233-250.jpg",
+      "playedAt": "2026-12-28T10:17:25.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Japan",
-      "artist": "Fontaines D.C.",
-      "album": "Dopamine Chamber",
-      "url": "https://musicbrainz.org/recording/44e16012-d035-4522-b75a-2e89c9d05536",
-      "image": "https://coverartarchive.org/release/532d9b99-48a8-45af-8552-5f697fe5e8dd/45951664105-250.jpg",
-      "playedAt": "2026-12-27T16:36:45.000Z",
+      "track": "The Gold - Phoebe Bridgers Version",
+      "artist": "Manchester Orchestra, Phoebe Bridgers",
+      "album": "The Gold (Phoebe Bridgers Version)",
+      "url": "https://musicbrainz.org/recording/9d71a9d7-c78a-47c4-83e2-55a0588f9bf9",
+      "image": "https://coverartarchive.org/release/4f6eb5ce-e90c-44dc-83b4-6e3166da8b2b/17395769739-250.jpg",
+      "playedAt": "2026-12-28T10:14:20.000Z",
       "nowPlaying": false
     },
     {
       "kind": "track",
-      "track": "Alaska",
-      "artist": "Maggie Rogers",
-      "album": "Heard It In A Past Life",
-      "url": "https://musicbrainz.org/recording/78129acc-3817-4419-867a-8a18f67220f7",
-      "image": "https://coverartarchive.org/release/4479e757-1b8f-45c0-be33-53305f96ec40/46360891961-250.jpg",
-      "playedAt": "2026-12-27T16:33:48.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Thorns",
-      "artist": "Wolf Alice",
-      "album": "The Clearing",
-      "url": "https://musicbrainz.org/recording/3b64442e-e255-4f77-96bf-4a414b59b223",
-      "image": "https://coverartarchive.org/release/c5d4f533-24a1-4596-acf6-50f46a462434/42005911603-250.jpg",
-      "playedAt": "2026-12-27T16:31:02.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "Northern Attitude",
-      "artist": "Noah Kahan",
-      "album": "Stick Season",
-      "url": "https://musicbrainz.org/recording/9ec974b9-ba99-434f-942a-99d6cc567933",
-      "image": "https://coverartarchive.org/release/07d82002-8360-4e3a-a0b6-d044a555a374/33826541294-250.jpg",
-      "playedAt": "2026-12-27T16:27:48.000Z",
+      "track": "the governor’s waltz",
+      "artist": "Phoebe Bridgers",
+      "album": "lost demos",
+      "url": "https://musicbrainz.org/recording/0d3e3ca6-6f00-4647-a5aa-05f4bf9a6f35",
+      "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
+      "playedAt": "2026-12-28T10:10:26.000Z",
       "nowPlaying": false
     }
   ],
