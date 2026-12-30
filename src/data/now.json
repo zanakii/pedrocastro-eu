@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-30T16:05:58.582Z",
+  "updatedAt": "2026-12-30T22:05:23.374Z",
   "listening": {
-    "kind": "album",
-    "album": "you seem pretty sad for a girl so in love",
-    "artist": "Olivia Rodrigo",
-    "trackCount": 12,
-    "url": "https://musicbrainz.org/release-group/4c4eee61-da1e-4115-8eb9-07e5b671fefe",
-    "image": "https://coverartarchive.org/release/01127828-0a50-47ff-b7a5-208bc6610ac8/45375084984-250.jpg",
-    "playedAt": "2026-12-29T18:37:15.000Z",
+    "kind": "track",
+    "track": "Good Luck, Babe!",
+    "artist": "Chappell Roan",
+    "album": "Good Luck, Babe!",
+    "url": "https://musicbrainz.org/recording/7194cfbb-36e7-48a1-b7aa-8dce21a0785a",
+    "image": "https://coverartarchive.org/release/3ac8029f-970c-4fe3-ac96-28752f02faa5/39110236072-250.jpg",
+    "playedAt": "2026-12-30T16:33:02.000Z",
     "nowPlaying": false
   },
   "reading": {
