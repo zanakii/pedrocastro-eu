@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-31T16:25:16.783Z",
+  "updatedAt": "2027-01-01T01:23:48.431Z",
   "music": [
+    {
+      "kind": "track",
+      "track": "The Old Law",
+      "artist": "Father John Misty",
+      "album": "The Old Law",
+      "url": "https://musicbrainz.org/recording/507b02e5-60f1-4416-a70d-0510d93d97b3",
+      "image": "https://coverartarchive.org/release/8d37f3bd-9b9f-4ec9-b73a-24c63cf2b872/44041388313-250.jpg",
+      "playedAt": "2026-12-31T14:31:12.000Z",
+      "nowPlaying": false
+    },
     {
       "kind": "track",
       "track": "Danny Nedelko",
@@ -39,16 +49,6 @@
       "url": "https://musicbrainz.org/recording/063de290-8573-4e78-b141-c3c41d278b94",
       "image": "https://coverartarchive.org/release/6d4e53b2-82d1-4154-907d-00f243284f2b/34996504978-250.jpg",
       "playedAt": "2026-12-30T21:56:03.000Z",
-      "nowPlaying": false
-    },
-    {
-      "kind": "track",
-      "track": "By the Way",
-      "artist": "Red Hot Chili Peppers",
-      "album": "By the Way (Deluxe Edition)",
-      "url": "https://musicbrainz.org/recording/e6414162-7adf-4c52-b325-5361dc84a059",
-      "image": "https://coverartarchive.org/release/5695ad5b-2208-4a04-9560-5def35d32616/1037127660-250.jpg",
-      "playedAt": "2026-12-30T21:52:35.000Z",
       "nowPlaying": false
     }
   ],

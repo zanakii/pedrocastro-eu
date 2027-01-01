@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-31T16:25:16.783Z",
+  "updatedAt": "2027-01-01T01:23:48.431Z",
   "listening": {
     "kind": "track",
-    "track": "Danny Nedelko",
-    "artist": "IDLES",
-    "album": "Joy as an Act of Resistance.",
-    "url": "https://musicbrainz.org/recording/0a311ba0-31cd-4359-873f-1aa931279e6a",
-    "image": "https://coverartarchive.org/release/4ced3135-4017-4516-88e2-309316c8edc3/24280947959-250.jpg",
-    "playedAt": "2026-12-30T22:07:08.000Z",
+    "track": "The Old Law",
+    "artist": "Father John Misty",
+    "album": "The Old Law",
+    "url": "https://musicbrainz.org/recording/507b02e5-60f1-4416-a70d-0510d93d97b3",
+    "image": "https://coverartarchive.org/release/8d37f3bd-9b9f-4ec9-b73a-24c63cf2b872/44041388313-250.jpg",
+    "playedAt": "2026-12-31T14:31:12.000Z",
     "nowPlaying": false
   },
   "reading": {
