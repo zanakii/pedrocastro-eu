@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-01T22:15:24.412Z",
+  "updatedAt": "2027-01-02T06:15:44.221Z",
   "listening": {
-    "kind": "track",
-    "track": "Tieduprightnow",
-    "artist": "Parcels",
-    "album": "Tieduprightnow",
-    "url": "https://musicbrainz.org/recording/f3818f24-cfd9-4bfe-9762-8fcdc0c4a8d1",
-    "image": "https://coverartarchive.org/release/a3d4c8f8-09ab-427f-a7fc-2264d00b47a8/21189955915-250.jpg",
-    "playedAt": "2027-01-01T20:29:43.000Z",
+    "kind": "album",
+    "album": "Lost Weekend",
+    "artist": "Phoebe Bridgers",
+    "trackCount": 4,
+    "url": "https://musicbrainz.org/release-group/706578f8-fb48-47f2-806d-a047dc408332",
+    "image": "https://coverartarchive.org/release/6fff51d5-929c-4c71-afff-4ef65d7a351c/46024832958-250.jpg",
+    "playedAt": "2027-01-01T22:10:46.000Z",
     "nowPlaying": false
   },
   "reading": {
