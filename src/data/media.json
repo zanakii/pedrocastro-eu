@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:15:44.221Z",
+  "updatedAt": "2027-01-02T11:21:56.622Z",
   "music": [
     {
       "kind": "album",
@@ -147,10 +147,10 @@
     {
       "show": "The Wire",
       "year": 2002,
-      "season": 3,
-      "number": 8,
-      "watchedAt": "2026-12-23T13:57:49.000Z",
-      "episode": "Moral Midgetry",
+      "season": 4,
+      "number": 1,
+      "watchedAt": "2027-01-01T14:01:57.000Z",
+      "episode": "Boys of Summer",
       "simkl": 8902,
       "url": "https://simkl.com/tv/8902/the-wire",
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/41/419191d030211db_c.webp&q=90"
@@ -200,5 +200,5 @@
       "image": "https://wsrv.nl/?url=https://simkl.in/posters/11/116270662d150894ff_c.webp&q=90"
     }
   ],
-  "seriesActivity": "2026-12-23T13:58:01.000Z"
+  "seriesActivity": "2027-01-01T14:02:01.000Z"
 }
